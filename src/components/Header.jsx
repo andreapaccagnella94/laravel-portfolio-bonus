@@ -3,10 +3,10 @@ import { NavLink } from "react-router-dom";
 export default function Header() {
 
     // create const for link names and hrefs
-    const menuLinks = [
+    /* const menuLinks = [
         { id: 1, name: "Home", link: "/" },
         { id: 2, name: "Project", link: "/project" },
-    ];
+    ]; */
 
     return (
         <header>
@@ -26,7 +26,7 @@ export default function Header() {
                         <span className="navbar-toggler-icon"></span>
                     </button>
                     <div className="collapse navbar-collapse" id="mainNavId">
-                        <ul className="navbar-nav me-auto mt-2 mt-lg-0">
+                        {/* <ul className="navbar-nav me-auto mt-2 mt-lg-0">
                             {menuLinks.map((item) => (
                                 <li className="nav-item" key={item.id}>
                                     <NavLink className="nav-link" to={item.link} aria-current="page">
@@ -34,7 +34,7 @@ export default function Header() {
                                     </NavLink>
                                 </li>
                             ))}
-                        </ul>
+                        </ul> */}
                         <form className="d-flex my-2 my-lg-0">
                             <input
                                 className="form-control me-sm-2"

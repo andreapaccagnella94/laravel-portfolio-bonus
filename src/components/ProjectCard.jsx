@@ -5,12 +5,13 @@ export default function ProjectCard({ project, isDetail }) {
     const isDetailProject = isDetail || false;
 
     // destrutturo 
-    const { id, name, cliente, periodo, riassunto, type, create_at } = project;
+    const { id, name, cliente, riassunto, type, created_at } = project;
 
     // recupero la data di creazione livello db
-
     function formatDate() {
-        const date = new Date(create_at);
+        const date = new Date(created_at);
+        // console.log(date);
+
         let day = date.getDate();
         let month = date.getMonth();
         const year = date.getFullYear();
@@ -29,6 +30,8 @@ export default function ProjectCard({ project, isDetail }) {
         return abstract + "...";
     }
 
+
+
     return (
         <>
             <div className="col-12">
@@ -36,7 +39,7 @@ export default function ProjectCard({ project, isDetail }) {
                     <div className="card-body">
                         {!isDetailProject
                             &&
-                            <h5 className="card-title">{name}</h5>
+                            <h3 className="card-title">{name}</h3>
                         }
                         <div className="type-name">
                             <strong>Tipo :</strong> {type.name}
@@ -54,7 +57,7 @@ export default function ProjectCard({ project, isDetail }) {
                             </Link>
                             :
                             <div className="">
-                                <address><em>Per {cliente} iniziato <time datetime="">{formatDate()}</time></em></address>
+                                <address><em>Per {cliente} iniziato <time>{formatDate()}</time></em></address>
                             </div>
                         }
                     </div>

@@ -10,7 +10,7 @@ export default function HomePage() {
     const { setIsLoading } = useLoading();
 
     // funzione per restituire i progetti presi dall'API
-    function fetchProject() {
+    function fetchProjects() {
         console.log("Ricevo i progetti...")
         setIsLoading(true)
 
@@ -32,7 +32,7 @@ export default function HomePage() {
     }
 
     // effetto per recuperare i progetti al montaggio del componente
-    useEffect(fetchProject, []);
+    useEffect(fetchProjects, []);
 
     return (
         <>
