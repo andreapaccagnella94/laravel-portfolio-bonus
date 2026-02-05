@@ -35,8 +35,8 @@ export default function ProjectCard({ project, isDetail }) {
     return (
         <>
             <div className="col-12">
-                <div className="card my-5 h-100">
-                    <div className="card-body">
+                <div className="card my-3 h-100">
+                    <div className="card-header">
                         {!isDetailProject
                             &&
                             <h3 className="card-title">{name}</h3>
@@ -44,12 +44,16 @@ export default function ProjectCard({ project, isDetail }) {
                         <div className="type-name">
                             <strong>Tipo :</strong> {type.name}
                         </div>
+                    </div>
+                    <div className="card-body">
                         <p className="card-text">
                             {isDetailProject
                                 ? riassunto
                                 : getAbstract()
                             }
                         </p>
+                    </div>
+                    <div className="card-footer">
                         {!isDetailProject
                             ?
                             <Link to={`/project/${id}`} className="btn btn-outline-primary">

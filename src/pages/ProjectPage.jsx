@@ -39,7 +39,7 @@ export default function ProjectPage() {
             <h1>{project.name}</h1>
 
             {/* elenco delle varie tecnologie */}
-            <div className="d-flex flex-wrap gap-2 mt-2">
+            <div className="d-flex flex-wrap gap-1 mt-2 mb-4">
                 {project.technologies
                     &&
                     project.technologies.map((tec) =>
